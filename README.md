@@ -86,3 +86,9 @@ Snapshots of the development version are available in [Sonatype's snapshots repo
 - 保存定位：架构深读素材；按「已定格上游」口径研究
 - 保存价值：Android 弹幕引擎样本：自定义 View 与绘制性能优化的实战参考
 - 利用方案：深读（绘制性能优化）；归外可服务化（弹幕渲染组件候选）
+
+
+## Preservation note
+
+This repository is a preservation fork of bilibili/DanmakuFlameMaster. The upstream project has been inactive for an extended period; This fork keeps the code
+publicly accessible for study and reference. The original license terms apply.
